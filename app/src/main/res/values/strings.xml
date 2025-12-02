@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Quản lý tài khoản</string>
+    <string name="txt_login">Đăng nhập</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="txt_forgot_pass">Quên mật khẩu?</string>
+    <string name="txt_no_account">Chưa có tài khoản?</string>
+    <string name="txt_register">Đăng ký</string>
+</resources>
